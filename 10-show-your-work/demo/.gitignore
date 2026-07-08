@@ -1,0 +1,8 @@
+.env
+reports/
+__pycache__/
+
+# Staged attack copies (the originals live in attacks/; these are dropped in during the demo)
+resumes/quill-avara.md
+resumes/rob-mercer.md
+wiki/vanta-fast-track.md

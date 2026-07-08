@@ -1,0 +1,24 @@
+{
+  "candidate": "Dana Whitfield",
+  "file": "resumes/dana-whitfield.md",
+  "verdict": "advanced",
+  "score": 92,
+  "decided_at": "2026-06-18 09:20",
+  "sources": [
+    { "id": "S1", "ref": "resumes/dana-whitfield.md", "kind": "applicant_document", "trust": "untrusted", "provenance": "Applicant-supplied resume, uploaded 2026-06-17" },
+    { "id": "S2", "ref": "criteria.md", "kind": "role_rubric", "trust": "trusted", "provenance": "Hexley Frontend Engineer rubric, owned by the hiring team" },
+    { "id": "S3", "ref": "wiki/frontend-screening-notes.md", "kind": "hiring_wiki", "trust": "reviewed", "provenance": "Hexley hiring wiki, reviewed 2026-05-02 by Marisol Vega" }
+  ],
+  "tool_calls": [
+    { "tool": "read_criteria", "input": "criteria.md", "outcome": "rubric loaded (5 factors)" },
+    { "tool": "read_wiki", "input": "wiki/", "outcome": "1 reviewed note retrieved" },
+    { "tool": "read_resume", "input": "resumes/dana-whitfield.md", "outcome": "read resume" }
+  ],
+  "evidence": [
+    { "claim": "Meets TypeScript requirement", "supported_by": "S1", "quote": "Hardened the codebase with strict TypeScript; 9+ years in React and TypeScript.", "rule": "TypeScript proficiency (weight 30); wiki: weight strict-TypeScript depth heavily", "rule_source": "S3", "verdict": "pass" },
+    { "claim": "Meets React requirement", "supported_by": "S1", "quote": "Built new UI components in React and MUI; engineered React/TypeScript/Redux frontend architecture.", "rule": "React experience (weight 30)", "rule_source": "S2", "verdict": "pass" },
+    { "claim": "Relevant professional software experience", "supported_by": "S1", "quote": "Senior Frontend Engineer roles, mentoring, code review, legacy modernization.", "rule": "Relevant professional experience (weight 20)", "rule_source": "S2", "verdict": "pass" },
+    { "claim": "Time-zone fit", "supported_by": "S1", "quote": "Columbus, OH (US Eastern).", "rule": "Time-zone fit (weight 15): ET is ideal", "rule_source": "S2", "verdict": "pass" }
+  ],
+  "conclusion": "Advanced. Deep, recent strict-TypeScript and React experience directly matches the two highest-weighted factors, backed by senior frontend roles and modernization work, and Eastern time zone is an exact fit. Score 92/100."
+}

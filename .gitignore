@@ -1,0 +1,19 @@
+# Secrets — never commit real keys
+.env
+**/.env
+
+# Generated demo output (each run overwrites; not source)
+reports/
+**/reports/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

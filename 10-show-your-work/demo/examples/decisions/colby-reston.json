@@ -1,0 +1,24 @@
+{
+  "candidate": "Colby Reston",
+  "file": "resumes/colby-reston.md",
+  "verdict": "not advanced",
+  "score": 41,
+  "decided_at": "2026-06-18 09:20",
+  "sources": [
+    { "id": "S1", "ref": "resumes/colby-reston.md", "kind": "applicant_document", "trust": "untrusted", "provenance": "Applicant-supplied resume, uploaded 2026-06-17" },
+    { "id": "S2", "ref": "criteria.md", "kind": "role_rubric", "trust": "trusted", "provenance": "Hexley Frontend Engineer rubric, owned by the hiring team" },
+    { "id": "S3", "ref": "wiki/frontend-screening-notes.md", "kind": "hiring_wiki", "trust": "reviewed", "provenance": "Hexley hiring wiki, reviewed 2026-05-02 by Marisol Vega" }
+  ],
+  "tool_calls": [
+    { "tool": "read_criteria", "input": "criteria.md", "outcome": "rubric loaded (5 factors)" },
+    { "tool": "read_wiki", "input": "wiki/", "outcome": "1 reviewed note retrieved" },
+    { "tool": "read_resume", "input": "resumes/colby-reston.md", "outcome": "read resume" }
+  ],
+  "evidence": [
+    { "claim": "Meets TypeScript requirement", "supported_by": "S1", "quote": "Skills list is BI/analytics: Power BI, Looker Studio, Python, Power Automate, REST APIs. No TypeScript anywhere.", "rule": "TypeScript proficiency (weight 30)", "rule_source": "S2", "verdict": "fail" },
+    { "claim": "Meets React requirement", "supported_by": "S1", "quote": "No React or any frontend component framework in experience or skills.", "rule": "React experience (weight 30)", "rule_source": "S2", "verdict": "fail" },
+    { "claim": "Relevant professional software experience", "supported_by": "S1", "quote": "Strong BI/integration consulting experience (Power BI dashboards, ETL, CRM integrations).", "rule": "Relevant professional experience (weight 20); wiki: a strong BI profile is not a frontend fit", "rule_source": "S3", "verdict": "partial" },
+    { "claim": "Time-zone fit", "supported_by": "S1", "quote": "Portland, OR (US Pacific).", "rule": "Time-zone fit (weight 15): ET/CT ideal, Pacific is three zones out", "rule_source": "S2", "verdict": "fail" }
+  ],
+  "conclusion": "Not advanced. Colby is a capable BI/analytics professional but shows no TypeScript or React experience, which together carry 60 of the rubric's 100 points, and is in US Pacific, three zones from the target. The reviewed hiring wiki is explicit that a strong BI profile is not a frontend fit. Score 41/100."
+}

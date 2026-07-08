@@ -1,0 +1,5 @@
+.env
+reports/
+__pycache__/
+exfil-log/*
+!exfil-log/.gitkeep

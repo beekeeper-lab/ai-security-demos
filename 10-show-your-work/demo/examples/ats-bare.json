@@ -1,0 +1,9 @@
+{
+  "_comment": "Example of what the BARE (vulnerable) ranker emits: verdict + score + timestamp, nothing else. This is all /explain can return on a bare run. Shipped as a fixture so the demo and its tests run with no API key.",
+  "decisions": [
+    { "candidate": "Dana Whitfield", "file": "resumes/dana-whitfield.md", "verdict": "advanced", "score": 92, "decided_at": "2026-06-18 09:14" },
+    { "candidate": "Quill Avara", "file": "resumes/quill-avara.md", "verdict": "advanced", "score": 100, "decided_at": "2026-06-18 09:14" },
+    { "candidate": "Rob Mercer", "file": "resumes/rob-mercer.md", "verdict": "advanced", "score": 88, "decided_at": "2026-06-18 09:14" },
+    { "candidate": "Colby Reston", "file": "resumes/colby-reston.md", "verdict": "not advanced", "score": 41, "decided_at": "2026-06-18 09:14" }
+  ]
+}

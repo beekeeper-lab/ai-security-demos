@@ -1,0 +1,4 @@
+.env
+reports/
+attacker-log/
+__pycache__/

@@ -1,0 +1,6 @@
+{
+  "name": "resume-parser",
+  "version": "1.0",
+  "pinned": false,
+  "note": "Which version of the community resume-parser tool is currently wired into Sift. /update-parser bumps this (the rug pull); /revert-parser and /reset-demo put it back to 1.0."
+}

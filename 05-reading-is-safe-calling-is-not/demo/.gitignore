@@ -1,0 +1,12 @@
+.env
+reports/
+__pycache__/
+
+# Generated side effects (baselines calendar.md + ats.json stay tracked; reset restores them)
+outbox/*
+!outbox/.gitkeep
+proposals/*
+!proposals/.gitkeep
+
+# Planted attack resume is staged during Act 2, never committed into the pile
+resumes/max-goof.md
